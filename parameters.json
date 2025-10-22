@@ -1,0 +1,51 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "sshPublicKeys_ek_ch02_name": {
+            "value": null
+        },
+        "virtualMachines_vm_web_ek_name": {
+            "value": null
+        },
+        "virtualMachines_vm_data_ek_name": {
+            "value": null
+        },
+        "storageAccounts_storch02ek_name": {
+            "value": null
+        },
+        "networkInterfaces_nic_web_ek_name": {
+            "value": null
+        },
+        "virtualNetworks_vnet_core_ek_name": {
+            "value": null
+        },
+        "networkInterfaces_nic_data_ek_name": {
+            "value": null
+        },
+        "networkSecurityGroups_nsg_web_name": {
+            "value": null
+        },
+        "storageAccounts_storch02eklog_name": {
+            "value": null
+        },
+        "networkSecurityGroups_nsg_data_name": {
+            "value": null
+        },
+        "storageAccounts_storch02eklogs_name": {
+            "value": null
+        },
+        "applicationSecurityGroups_asg_web_name": {
+            "value": null
+        },
+        "applicationSecurityGroups_asg_data_name": {
+            "value": null
+        },
+        "applicationSecurityGroups_asg_mgmt_name": {
+            "value": null
+        },
+        "workspaces_law_ch02_ek_name": {
+            "value": null
+        }
+    }
+}
